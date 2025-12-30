@@ -1,0 +1,13 @@
+# IDE
+.idea/
+.vscode/
+
+# venv
+.venv/
+venv/
+
+# cache
+__pycache__/
+
+# local files
+logs/
